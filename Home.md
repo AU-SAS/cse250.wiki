@@ -12,3 +12,13 @@ Is it running: `sudo systemctl status mariadb`
 Default port : 3306
 
 Connect to the database `sudo mariadb -u root -p`
+
+# Projects
+
+## Project 1 
+
+Name:
+
+Students:
+
+[Link]()
