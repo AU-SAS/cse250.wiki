@@ -1,0 +1,35 @@
+# Database `Uni`
+
+## Entities
+
+1. Student
+2. Teacher
+3. Class
+
+### Student
+
+1. ID: integer, auto increment
+2. Name: full name
+
+
+### Teacher
+
+1. ID: integer, auto increment
+2. Name: full name
+
+
+# Class
+
+A class is a course being offered in a particular semester of a year with one teacher and several students. There should be at least 5 students.
+
+1. ID: integer, auto increment
+2. Course-Code: Unique course code
+3. Course-Name: One-line course name.
+4. Semester: Monsoon/Winter/Summer [YYYY]
+5. Teacher: The teacher who is teaching this course (Foreign Key)
+
+# Join-Student-Class
+
+1. Class ID
+2. Student ID
+3. Apply composite key (class id, student id)
