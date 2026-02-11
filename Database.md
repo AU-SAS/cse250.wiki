@@ -18,7 +18,7 @@
 2. Name: full name
 
 
-# Class
+### Class
 
 A class is a course being offered in a particular semester of a year with one teacher and several students. There should be at least 5 students.
 
@@ -28,8 +28,13 @@ A class is a course being offered in a particular semester of a year with one te
 4. Semester: Monsoon/Winter/Summer [YYYY]
 5. Teacher: The teacher who is teaching this course (Foreign Key)
 
-# Join-Student-Class
+## Joins
 
+### Join-Student-Class
+
+There is many-to-many relation between `Class` and `Student` entities. A student can be enrolled into many classes, and a class typically has many students.
+
+**Table Structure**:
 1. Class ID
 2. Student ID
 3. Apply composite key (class id, student id)
