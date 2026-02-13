@@ -14,7 +14,9 @@
 
 ### Teacher
 
-1. ID: integer, auto increment
+A nation-wide university with multiple branches typically has around 5k teachers. We want to support 10k teachers. A `smallint unisigned` MariaDB variable type supports 65,535 values. We select this as our ID type.
+
+1. ID: smallint unsigned, auto increment
 2. Name: full name
 
 
