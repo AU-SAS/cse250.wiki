@@ -101,4 +101,4 @@ Name: high speed movie ticket booking (caching, test high # of concurrent users)
 
 Students: AU2240109-Aditya Niravbhai Bhatt; AU2420177-Aryan Kishore Tarachandani; AU2420165-Dev Chintan Shah; AU2320253-Jash Mukeshbhai Agicha
 
-[Link](https://github.com/AryanTara-edX/CSE250--Group-11)
+[Link](https://github.com/JashAgicha11/ArenaX)
