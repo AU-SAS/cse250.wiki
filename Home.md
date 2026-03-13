@@ -45,7 +45,7 @@ Name: student record system (primary school, 1-4) (JS)
 
 Students: AU2400018-Hemangi Hasmukhbhai Makwana; AU2420006-Sonam Dwivedi; AU2410483-Heer Shah
 
-[Link]()
+[Link](https://github.com/heer-shah11/school-mgmt)
 
 ## Project 5
 
@@ -61,7 +61,7 @@ Name: website with login (admin) internal (JS)
 
 Students: AU2420014-Yug Digneshbhai Bangoriya; AU2400014-Kamya Parthesh Shah; AU2420150-Jawal Vishal Agrawal
 
-[Link]()
+[Link](https://github.com/Jawal23/DBMS_TeamProject.git)
 
 ## Project 7
 
