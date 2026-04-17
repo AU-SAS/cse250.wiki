@@ -97,7 +97,7 @@ Students: AU2420056-Paarth Jawaharani; AU2420166-Pranav Sushil Jain
 
 ## Project 11
 
-Name: high speed movie ticket booking (caching, test high # of concurrent users)
+Name: Multisport Platform ArenaX
 
 Students: AU2240109-Aditya Niravbhai Bhatt; AU2420177-Aryan Kishore Tarachandani; AU2420165-Dev Chintan Shah; AU2320253-Jash Mukeshbhai Agicha
 
